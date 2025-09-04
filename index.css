@@ -1,0 +1,99 @@
+body {
+    background: linear-gradient(135deg, #0a0f5c, #1b1f83);
+    font-family: 'Arial Black', sans-serif;
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+
+h1 {
+    font-size: 2.5rem;
+    color: #f9d342;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    margin-bottom: 30px;
+}
+
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;   
+}
+
+.box {
+    background: #11144c;
+    border: 3px solid #f9d342;
+    border-radius: 20px;
+    padding: 25px;
+    width: 180px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+.box h3 {
+    font-size: 1.5rem;
+    color: #f05a28;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 6px black;
+}
+
+
+#home-el, #guest-el {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 15px 0;
+    padding: 15px;
+    background: #000;
+    color: #00ff88;
+    border-radius: 12px;
+    border: 2px solid #444;
+    box-shadow: inset 0 0 12px #00ff88;
+}
+
+button {
+    background: #f05a28;
+    border: none;
+    padding: 10px 18px;
+    margin: 6px;
+    border-radius: 12px;
+    font-size: 1rem;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #ff7833;
+    transform: scale(1.1);
+}
+
+
+.reset {
+    display: block;
+    margin: 20px auto;   
+    background: #f9d342;
+    color: #111;
+    font-size: 1.2rem;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.reset:hover {
+    background: #ffe15d;
+    transform: scale(1.1);
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basketball_scoreboard</title>
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+    <div>
+        <h1>Basket Ball Scoreboard🏀</h1>
+    </div>
+    <div class = "scoreboard">
+        <div class="box">
+            <h3>Home</h3>
+            <div id = "home-el">0</div>
+            <button onclick = "plusone()">+1</button>
+            <button onclick = "plustwo()">+2</button>
+            <button onclick = "plusthree()">+3</button>
+        </div>
+        <div class = "box">
+            <h3>Guest</h3>
+            <div id = "guest-el">0</div>
+            <button onclick = "plusoneg()">+1</button>
+            <button onclick = "plustwog()">+2</button>
+            <button onclick = "plusthreeg()">+3</button>
+        </div>
+        
+    </div>
+    <div>
+        <button  class =" reset" onclick = "reset()">Reset</button>
+    </div>
+    <script src="index.js"></script>
+    
+</body>
+</html>
